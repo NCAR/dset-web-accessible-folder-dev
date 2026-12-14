@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gmd:MD_Metadata xmlns="http://www.w3.org/2005" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:gco="http://www.isotc211.org/2005/gco" xmlns:gmd="http://www.isotc211.org/2005/gmd" xmlns:gmi="http://www.isotc211.org/2005/gmi" xmlns:gml="http://www.opengis.net/gml" xmlns:gmx="http://www.isotc211.org/2005/gmx" xmlns:gmr="http://www.isotc211.org/2005/gmr" xmlns:gms="http://www.isotc211.org/2005/gms" xmlns:gts="http://www.isotc211.org/2005/gts" xsi:schemaLocation="http://www.isotc211.org/2005/gmi http://www.ngdc.noaa.gov/metadata/published/xsd/schema.xsd">
     <gmd:fileIdentifier>
-        <gco:CharacterString>10.5281/zenodo.19686242</gco:CharacterString>
+        <gco:CharacterString>10.5281/zenodo.25205593</gco:CharacterString>
     </gmd:fileIdentifier>
 
     <gmd:language>
@@ -46,7 +46,7 @@
     </gmd:contact>
 
     <gmd:dateStamp>
-        <gco:DateTime>2026-12-10T18:01:56.815921</gco:DateTime>
+        <gco:DateTime>2026-12-14T11:42:14.629893</gco:DateTime>
     </gmd:dateStamp>
 
     <gmd:metadataStandardName>
@@ -58,7 +58,7 @@
     </gmd:metadataStandardVersion>
 
     <gmd:dataSetURI>
-        <gco:CharacterString>https://doi.org/10.5281/zenodo.19686242</gco:CharacterString>
+        <gco:CharacterString>https://doi.org/10.5281/zenodo.25205593</gco:CharacterString>
     </gmd:dataSetURI>
 
     <gmd:metadataExtensionInfo>
@@ -66,13 +66,13 @@
             <gmd:extensionOnLineResource>
                 <gmd:CI_OnlineResource>
                     <gmd:linkage>
-                        <gmd:URL>https://github.com/NCAR/geocat-comp/tree/v2026.04.0</gmd:URL>
+                        <gmd:URL>https://github.com/NCAR/geocat-comp/tree/v2026.11.0</gmd:URL>
                     </gmd:linkage>
                     <gmd:name>
-                        <gco:CharacterString>https://github.com/NCAR/geocat-comp/tree/v2026.04.0</gco:CharacterString>
+                        <gco:CharacterString>https://github.com/NCAR/geocat-comp/tree/v2026.11.0</gco:CharacterString>
                     </gmd:name>
-                    <gmd:description gco:nilReason="missing">
-                        <gco:CharacterString></gco:CharacterString>
+                    <gmd:description>
+                        <gco:CharacterString>IsSupplementTo</gco:CharacterString>
                     </gmd:description>
                     <gmd:function>
                         <gmd:CI_OnLineFunctionCode codeList="./resources/codeList.xml#CI_OnLineFunctionCode" codeListValue="information">information</gmd:CI_OnLineFunctionCode>
@@ -92,8 +92,8 @@
                     <gmd:name>
                         <gco:CharacterString>https://zenodo.org/communities/nsfncar/</gco:CharacterString>
                     </gmd:name>
-                    <gmd:description gco:nilReason="missing">
-                        <gco:CharacterString></gco:CharacterString>
+                    <gmd:description>
+                        <gco:CharacterString>IsPartOf</gco:CharacterString>
                     </gmd:description>
                     <gmd:function>
                         <gmd:CI_OnLineFunctionCode codeList="./resources/codeList.xml#CI_OnLineFunctionCode" codeListValue="information">information</gmd:CI_OnLineFunctionCode>
@@ -203,33 +203,43 @@
 
 What's Changed
 
+Bug Fixes
+
+
+
+Temporarily pin micromamba version in CI by @kafitzgerald in https://github.com/NCAR/geocat-comp/pull/855
+
+saturation_vapor_pressure_slope constant fix by @cyschneck in https://github.com/NCAR/geocat-comp/pull/880
+
+
 Maintenance
 
 
 
-Upstream testing numba/numpy/uxarray update  by @anissa111 in https://github.com/NCAR/geocat-comp/pull/828
-
-CI Update (upstream failure auto issue creation + --last-failed) by @anissa111 in https://github.com/NCAR/geocat-comp/pull/830
-
-Update release note formatting by @anissa111 in https://github.com/NCAR/geocat-comp/pull/832
-
-Put test data into subdirectory by @anissa111 in https://github.com/NCAR/geocat-comp/pull/834
-
-update pr template by @anissa111 in https://github.com/NCAR/geocat-comp/pull/836
-
-7-Day Dependabot Cooldown by @cyschneck in https://github.com/NCAR/geocat-comp/pull/843
+Remove micromamba version pin from CI by @kafitzgerald in https://github.com/NCAR/geocat-comp/pull/857
 
 
 Other
 
 
 
-Update Read the Docs by @kafitzgerald in https://github.com/NCAR/geocat-comp/pull/837
+Ignore AMS journal links in linkcheck by @kafitzgerald in https://github.com/NCAR/geocat-comp/pull/851
 
-Remove me from repo by @anissa111 in https://github.com/NCAR/geocat-comp/pull/840
+Disable ASV benchmarking workflow on main by @kafitzgerald in https://github.com/NCAR/geocat-comp/pull/854
+
+Add GitHub signup URL to linkcheck ignore by @kafitzgerald in https://github.com/NCAR/geocat-comp/pull/870
+
+fixed error after zonal mean change by @dylannelson in https://github.com/NCAR/geocat-comp/pull/883
 
 
-Full Changelog: https://github.com/NCAR/geocat-comp/compare/v2026.03.0...v2026.04.0</gco:CharacterString>
+New Contributors
+
+
+
+@dylannelson made their first contribution in https://github.com/NCAR/geocat-comp/pull/883
+
+
+Full Changelog: https://github.com/NCAR/geocat-comp/compare/v2026.04.0...v2026.11.0</gco:CharacterString>
             </gmd:abstract>
 
             <gmd:pointOfContact>
