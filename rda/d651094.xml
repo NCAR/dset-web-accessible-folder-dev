@@ -49,7 +49,7 @@
     </gmd:CI_ResponsibleParty>
   </gmd:contact>
   <gmd:dateStamp>
-    <gco:DateTime>2026-12-02T22:57:31Z</gco:DateTime>
+    <gco:DateTime>2026-12-16T21:10:54Z</gco:DateTime>
   </gmd:dateStamp>
   <gmd:metadataStandardName>
     <gco:CharacterString>ISO 19115 Geographic Information - Metadata</gco:CharacterString>
@@ -144,6 +144,16 @@
       </gmd:citation>
       <gmd:abstract>
         <gco:CharacterString>Microplastics (MP) have become a pervasive contaminant throughout the global ocean, with high concentrations observed even in Arctic sea ice. However, the processes driving temporal and spatial variability in MP concentrations in Arctic sea ice and ocean, including the elevated concentrations in Arctic sea ice compared to the underlying ocean, are not yet understood. To improve understanding of ice-ocean exchange and transport of MP in the Arctic, we have implemented positively and neutrally buoyant MP as passive tracers in the sea ice and ocean components of a global climate model, the Community Earth System Model version 2.3 (CESM2.3). Our simulations demonstrate that enhanced MP concentrations in Arctic sea ice relative to the underlying ocean are primarily driven by the uptake of MP during ice formation being higher than release during surface ice melt. Temporal variability in sea ice MP is closely linked to sea ice thickness and is less sensitive to variability in surface ocean MP. We find that Arctic sea ice acts as a seasonal sink for MP, with only a minor influence on MP distributions at lower latitudes. In addition, the model results suggest that seasonal and regional variability should be considered when interpreting observations of MP abundance and distributions, particularly in the Barents and Kara Seas, where pronounced seasonal variability in positively buoyant MP is simulated.
+
+Experiment Descriptions
+
+       * g.e23_a17.G_IAF_JRA.f19_g17.MISO.Spinup.t02 - Control GIAF case from 1958 to 2018. Microplastics initialized from zero.
+       * g.e23_a17.G_IAF_JRA.f19_g17.MISO.Spinup.t03 - Sensitivity GIAF case from 1958 to 2018. No uptake of plastics from ocean to sea ice.
+       * g.e23_a17.G_IAF_JRA.f19_g17.MISO.Spinup.t05 - Sensitivity GIAF case from 1958 to 2018. Change release factor due to surface melt (krelm) from 0.0 to 0.03.
+       * g.e23_a17.G_IAF_JRA.f19_g17.MISO.Spinup.t06a - Sensitivity GIAF case from 1958 to 2018. Constant ocean neutrally buoyant MP concentration of 2.1e-10 kg / kg.
+       * g.e23_a17.G_IAF_JRA.f19_g17.MISO.Spinup.t06b - Sensitivity GIAF case from 1958 to 2018. Constant ocean positively buoyant MP concentration of 1.3e-9 kg / kg.
+       * g.e23_a17.G_IAF_JRA.f19_g17.MISO.Spinup.t07a - Sensitivity GIAF case from 1958 to 2018. Constant atmospheric deposition of MPs.
+       * g.e23_a17.G_IAF_JRA.f19_g17.MISO.Spinup.t09 - Sensitivity GIAF case from 1958 to 2018. Increase Arctic input flux of MP by 10000 times.
 
 For a complete list of available variables click on the Documentation Tab.</gco:CharacterString>
       </gmd:abstract>
@@ -255,7 +265,7 @@ For a complete list of available variables click on the Documentation Tab.</gco:
               <gmd:date>
                 <gmd:CI_Date>
                   <gmd:date>
-                    <gco:Date>2026-11-16</gco:Date>
+                    <gco:Date>2026-12-04</gco:Date>
                   </gmd:date>
                   <gmd:dateType>
                     <gmd:CI_DateTypeCode codeList="http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#CI_DateTypeCode" codeListValue="revision">revision</gmd:CI_DateTypeCode>
@@ -263,7 +273,7 @@ For a complete list of available variables click on the Documentation Tab.</gco:
                 </gmd:CI_Date>
               </gmd:date>
               <gmd:edition>
-                <gco:CharacterString>25.3</gco:CharacterString>
+                <gco:CharacterString>25.4</gco:CharacterString>
               </gmd:edition>
               <gmd:citedResponsibleParty>
                 <gmd:CI_ResponsibleParty>
@@ -301,7 +311,7 @@ For a complete list of available variables click on the Documentation Tab.</gco:
               <gmd:date>
                 <gmd:CI_Date>
                   <gmd:date>
-                    <gco:Date>2026-11-16</gco:Date>
+                    <gco:Date>2026-12-04</gco:Date>
                   </gmd:date>
                   <gmd:dateType>
                     <gmd:CI_DateTypeCode codeList="http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#CI_DateTypeCode" codeListValue="revision">revision</gmd:CI_DateTypeCode>
@@ -309,7 +319,7 @@ For a complete list of available variables click on the Documentation Tab.</gco:
                 </gmd:CI_Date>
               </gmd:date>
               <gmd:edition>
-                <gco:CharacterString>25.3</gco:CharacterString>
+                <gco:CharacterString>25.4</gco:CharacterString>
               </gmd:edition>
               <gmd:citedResponsibleParty>
                 <gmd:CI_ResponsibleParty>
@@ -386,7 +396,7 @@ For a complete list of available variables click on the Documentation Tab.</gco:
       <gmd:transferOptions>
         <gmd:MD_DigitalTransferOptions>
           <gmd:transferSize>
-            <gco:Real>0</gco:Real>
+            <gco:Real>721494.533</gco:Real>
           </gmd:transferSize>
           <gmd:onLine>
             <gmd:CI_OnlineResource>
